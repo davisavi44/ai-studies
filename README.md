@@ -1,1 +1,2 @@
 # AI Studies
+# ai-studies
